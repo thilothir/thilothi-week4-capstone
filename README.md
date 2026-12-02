@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--thilothi-week4-capstone--thilothir.aem.page/
+- Live: https://main--thilothi-week4-capstone--thilothir.aem.live/
 
 ## Documentation
 
