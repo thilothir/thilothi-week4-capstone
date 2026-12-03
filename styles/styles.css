@@ -327,7 +327,7 @@ main .section.highlight {
 /* Explore By Region Section */
 
 main .section.region-intro {
-  background: #f97316;
+  background: #aadbf1;;
   padding: 80px 0;
   margin: 0;
 }
@@ -353,4 +353,44 @@ main .section.region-intro p {
   font-size: 1.5rem;
   line-height: 1.8;
   color: #000;
+}
+
+/* Orange Background */
+main .section.orange-bg {
+  background-color: #f6b26b;
+  margin: 0;
+  padding: 80px 0;
+}
+
+/* Gray Background */
+main .section.gray-bg {
+  background-color: #f2f2f0;
+  margin: 0;
+  padding: 80px 0;
+}
+
+/* Region Intro (Best for Explore By Region) */
+main .section.region-intro {
+  background-color: #f6f1e8;
+  margin: 0;
+  padding: 80px 0;
+}
+
+main .section.region-intro h1,
+main .section.region-intro h2 {
+  text-align: center;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 32px;
+  color: #131313;
+}
+
+main .section.region-intro p {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #505050;
 }
