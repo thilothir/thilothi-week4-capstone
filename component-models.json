@@ -169,6 +169,18 @@
         "value": "",
         "label": "Text",
         "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonText",
+        "label": "Button Text",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonLink",
+        "label": "Button Link",
+        "valueType": "string"
       }
     ]
   },
@@ -247,14 +259,28 @@
         "valueType": "string"
       },
       {
-        "component": "aem-content",
-        "name": "content_buttonOne",
-        "label": "Button One"
+        "component": "text",
+        "name": "buttonOneText",
+        "label": "Button OneText",
+        "valueType": "string"
       },
       {
-        "component": "aem-content",
-        "name": "content_buttonTwo",
-        "label": "Button Two"
+        "component": "text",
+        "name": "buttonOneLink",
+        "label": "Button One Link",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonTwoText",
+        "label": "Button TwoText",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonTwoLink",
+        "label": "Button Two Link",
+        "valueType": "string"
       }
     ]
   }
