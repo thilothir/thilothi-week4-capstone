@@ -357,21 +357,21 @@ main .section.region-intro p {
 
 /* Orange Background */
 main .section.orange-bg {
-  background-color: #f6b26b;
+  background-color: #ea9943;
   margin: 0;
   padding: 80px 0;
 }
 
 /* Gray Background */
 main .section.gray-bg {
-  background-color: #f2f2f0;
+  background-color: #f5f53a;
   margin: 0;
   padding: 80px 0;
 }
 
 /* Region Intro (Best for Explore By Region) */
 main .section.region-intro {
-  background-color: #f6f1e8;
+  background-color: #e2a93f;
   margin: 0;
   padding: 80px 0;
 }
