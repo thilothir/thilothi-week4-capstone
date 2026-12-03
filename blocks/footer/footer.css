@@ -1,20 +1,96 @@
+/* ==========================
+   FOOTER
+========================== */
+
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  background: #0f172a;
+  color: #fff;
+  font-size: 0.95rem;
 }
 
 footer .footer > div {
-  margin: auto;
   max-width: 1200px;
-  padding: 40px 24px 24px;
+  margin: 0 auto;
+  padding: 64px 24px 32px;
 }
 
-footer .footer p {
-  margin: 0;
+/* Footer Content Layout */
+
+footer .default-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+/* Headings */
+
+footer h3,
+footer h4 {
+  margin-bottom: 16px;
+  color: #fbbf24;
+}
+
+footer h3 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+footer h4 {
+  font-size: 1.1rem;
+}
+
+/* Paragraphs */
+
+footer p {
+  margin: 0 0 10px;
+  color: rgba(255,255,255,.8);
+  line-height: 1.7;
+}
+
+/* Links */
+
+footer a {
+  color: rgba(255,255,255,.8);
+  text-decoration: none;
+  transition: color .3s ease;
+}
+
+footer a:hover {
+  color: #fbbf24;
+}
+
+/* Bottom Copyright */
+
+footer .default-content-wrapper > div:last-child {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 20px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (min-width: 768px) {
+
+  footer .default-content-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+
+/* ==========================
+   DESKTOP
+========================== */
+
+@media (min-width: 1024px) {
+
+  footer .default-content-wrapper {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  footer .default-content-wrapper > div:last-child {
+    grid-column: 1 / -1;
   }
 }

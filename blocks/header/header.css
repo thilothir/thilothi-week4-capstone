@@ -270,3 +270,43 @@ header nav .nav-sections ul > li > ul > li {
 header nav .nav-tools {
   grid-area: tools;
 }
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  position: relative;
+  z-index: 10000;
+}
+
+/* Lock page scroll when menu is open */
+/* Mobile navigation styling only */
+
+@media (max-width: 899px) {
+
+  header nav[aria-expanded='true'] {
+    background: #fff;
+    position: relative;
+    z-index: 9999;
+  }
+
+  header nav[aria-expanded='true'] .nav-sections {
+    display: block;
+    visibility: visible;
+  }
+
+  header nav .nav-sections ul {
+    padding: 24px 0;
+  }
+
+  header nav .nav-sections li {
+    margin-bottom: 16px;
+  }
+
+  header nav .nav-sections a {
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+}
