@@ -64,26 +64,26 @@
         },
         {
           "component": "text",
-          "name": "buttonOneText",
-          "label": "Button OneText",
+          "name": "primaryCtaLabel",
+          "label": "Primary CTA Text",
           "valueType": "string"
         },
         {
           "component": "text",
-          "name": "buttonOneLink",
-          "label": "Button One Link",
+          "name": "primaryCtaLink",
+          "label": "Primary CTA Link",
           "valueType": "string"
         },
         {
           "component": "text",
-          "name": "buttonTwoText",
-          "label": "Button TwoText",
+          "name": "secondaryCtaLabel",
+          "label": "Secondary CTA Text",
           "valueType": "string"
         },
         {
           "component": "text",
-          "name": "buttonTwoLink",
-          "label": "Button Two Link",
+          "name": "secondaryCtaLink",
+          "label": "Secondary CTA Link",
           "valueType": "string"
         }
       ]
