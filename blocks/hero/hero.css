@@ -1,20 +1,27 @@
-/* HERO WRAPPER */
+/* ==================================
+   HERO WRAPPER
+================================== */
 .hero-wrapper {
   width: 100%;
   overflow: hidden;
 }
 
-/* HERO */
+/* ==================================
+   HERO
+================================== */
 .hero {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: flex-start;
   overflow: hidden;
-  border-radius: 0;
+  width: 100%;
+  min-height: 80vh;
 }
 
-/* IMAGE */
+/* ==================================
+   IMAGE
+================================== */
 .hero picture,
 .hero img {
   position: absolute;
@@ -25,9 +32,12 @@
 
 .hero img {
   object-fit: cover;
+  object-position: center center;
 }
 
-/* DARK OVERLAY */
+/* ==================================
+   OVERLAY
+================================== */
 .hero::before {
   content: "";
   position: absolute;
@@ -43,7 +53,9 @@
   z-index: 1;
 }
 
-/* CONTENT CONTAINER */
+/* ==================================
+   CONTENT
+================================== */
 .hero > div:nth-child(3) {
   position: relative;
   z-index: 2;
@@ -53,7 +65,9 @@
   margin-left: 7%;
 }
 
-/* EYEBROW */
+/* ==================================
+   EYEBROW
+================================== */
 .hero > div:nth-child(3) p:first-child {
   color: #f4b942;
   font-size: 0.95rem;
@@ -63,7 +77,9 @@
   margin-bottom: 12px;
 }
 
-/* HERO TITLE */
+/* ==================================
+   TITLE
+================================== */
 .hero > div:nth-child(3) p:nth-child(2) {
   color: #fff;
   font-size: clamp(2.5rem, 5vw, 4.8rem);
@@ -73,7 +89,9 @@
   text-shadow: 0 4px 20px rgba(0, 0, 0, .4);
 }
 
-/* DESCRIPTION */
+/* ==================================
+   DESCRIPTION
+================================== */
 .hero > div:nth-child(3) .richtext p,
 .hero > div:nth-child(3) div p {
   color: rgba(255,255,255,.9);
@@ -83,7 +101,9 @@
   margin-bottom: 32px;
 }
 
-/* CTA */
+/* ==================================
+   CTA
+================================== */
 .hero > div:nth-child(4) {
   position: relative;
   z-index: 2;
@@ -111,8 +131,11 @@
   transform: translateY(-3px);
 }
 
-/* TABLET */
+/* ==================================
+   TABLET
+================================== */
 @media (max-width: 768px) {
+
   .hero {
     min-height: 65vh;
   }
@@ -120,6 +143,7 @@
   .hero > div:nth-child(3) {
     margin-left: 0;
     padding: 24px;
+    max-width: 100%;
   }
 
   .hero > div:nth-child(4) {
@@ -132,46 +156,79 @@
   }
 }
 
-/* MOBILE */
+/* ==================================
+   MOBILE
+================================== */
 @media (max-width: 599px) {
+
   .hero {
-    min-height: 85vh;
+    min-height: 60vh;
     align-items: flex-end;
+  }
+
+  .hero img {
+    object-fit: cover;
+    object-position: center center;
   }
 
   .hero::before {
     background:
       linear-gradient(
         180deg,
-        rgba(0,0,0,.15) 0%,
-        rgba(0,0,0,.4) 40%,
-        rgba(0,0,0,.88) 100%
+        rgba(0,0,0,.2) 0%,
+        rgba(0,0,0,.45) 50%,
+        rgba(0,0,0,.85) 100%
       );
   }
 
   .hero > div:nth-child(3) {
-    padding: 24px 20px 80px;
+    max-width: 100%;
+    margin-left: 0;
+    padding: 20px;
   }
 
   .hero > div:nth-child(3) p:first-child {
-    font-size: .8rem;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
   }
 
   .hero > div:nth-child(3) p:nth-child(2) {
-    font-size: 2.3rem;
+    font-size: 2rem;
+    line-height: 1.15;
+    margin-bottom: 16px;
   }
 
-  .hero > div:nth-child(3) div p {
+  .hero > div:nth-child(3) div p,
+  .hero > div:nth-child(3) .richtext p {
     font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
   }
 
   .hero > div:nth-child(4) {
     margin-left: 20px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
+    margin-top: 0;
   }
 
   .hero > div:nth-child(4) p {
-    width: 100%;
-    max-width: 220px;
+    width: auto;
+    max-width: none;
+    padding: 12px 24px;
+    font-size: 0.95rem;
   }
+}
+
+/* ==================================
+   PREVENT HORIZONTAL SCROLL
+================================== */
+html,
+body {
+  overflow-x: hidden;
+}
+
+main,
+.hero-wrapper,
+.hero {
+  max-width: 100%;
 }
