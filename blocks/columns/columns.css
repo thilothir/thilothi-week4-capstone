@@ -1,33 +1,125 @@
+/* SECTION */
+.columns-container {
+  padding: 64px 0;
+}
+
+/* WRAPPER */
+.columns {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* COLUMN ROW */
 .columns > div {
   display: flex;
   flex-direction: column;
+  gap: 32px;
 }
 
-.columns img {
-  width: 100%;
-}
-
+/* COLUMN */
 .columns > div > div {
-  order: 1;
+  flex: 1;
 }
 
-.columns > div > .columns-img-col {
-  order: 0;
+/* IMAGE */
+.columns .columns-img-col {
+  overflow: hidden;
+  border-radius: 20px;
 }
 
-.columns > div > .columns-img-col img {
+.columns .columns-img-col img {
+  width: 100%;
   display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
 }
 
-@media (width >= 900px) {
+.columns > div:hover .columns-img-col img {
+  transform: scale(1.03);
+}
+
+/* CONTENT */
+.columns h1,
+.columns h2,
+.columns h3,
+.columns h4 {
+  margin: 0 0 16px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #111;
+}
+
+.columns h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.columns h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.columns p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+.columns .button,
+.columns .button.primary,
+.columns .button.secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 14px 28px;
+  border-radius: 999px;
+
+  background: #ff7a00;
+  color: #fff !important;
+
+  text-decoration: none;
+  font-weight: 700;
+
+  transition: all .3s ease;
+  box-shadow: 0 10px 25px rgba(255,122,0,.25);
+}
+
+.columns .button::after {
+  content: "→";
+  transition: transform .3s ease;
+}
+
+.columns .button:hover {
+  background: #e56d00;
+  transform: translateY(-3px);
+}
+
+.columns .button:hover::after {
+  transform: translateX(4px);
+}
+
+/* DESKTOP */
+/* Automatically works for 2,3,4 columns */
+@media (min-width: 900px) {
+
   .columns > div {
+    display: grid;
+    gap: 48px;
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(300px, 1fr)
+    );
     align-items: center;
-    flex-direction: unset;
-    gap: 24px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 899px) {
+
+  .columns-container {
+    padding: 40px 0;
   }
 
-  .columns > div > div {
-    flex: 1;
-    order: unset;
+  .columns > div {
+    gap: 24px;
   }
 }

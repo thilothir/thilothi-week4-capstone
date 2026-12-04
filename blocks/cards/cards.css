@@ -1,22 +1,35 @@
+/* CARD GRID */
 .cards > ul {
   list-style: none;
   margin: 0;
   padding: 0;
+
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
 }
 
+/* CARD */
 .cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+  background: #fff;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
 }
 
-.cards .cards-card-body {
-  margin: 16px;
+/* HOVER */
+.cards > ul > li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
 }
 
+/* IMAGE */
 .cards .cards-card-image {
+  overflow: hidden;
   line-height: 0;
 }
 
@@ -24,4 +37,69 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.cards > ul > li:hover img {
+  transform: scale(1.08);
+}
+
+/* CONTENT */
+.cards .cards-card-body {
+  padding: 24px;
+  margin: 0;
+}
+
+/* DESTINATION NAME */
+.cards .cards-card-body h4 {
+  margin: 0 0 10px;
+
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #111;
+
+  transition: color 0.3s ease;
+}
+
+.cards > ul > li:hover h4 {
+  color: #ff7a00;
+}
+
+/* DESTINATION DESCRIPTION */
+.cards .cards-card-body p {
+  margin: 0;
+
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* ORANGE ACCENT LINE */
+.cards .cards-card-body::before {
+  content: "";
+  display: block;
+
+  width: 50px;
+  height: 4px;
+
+  background: #ff7a00;
+  border-radius: 20px;
+
+  margin-bottom: 16px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .cards > ul {
+    gap: 24px;
+  }
+
+  .cards .cards-card-body {
+    padding: 20px;
+  }
+
+  .cards .cards-card-body h4 {
+    font-size: 1.4rem;
+  }
 }
