@@ -272,14 +272,14 @@
       },
       {
         "component": "text",
-        "name": "primaryCtaLabel",
-        "label": "Primary CTA Text",
+        "name": "SecondaryCtaLabel",
+        "label": "Secondary CTA Text",
         "valueType": "string"
       },
       {
         "component": "text",
-        "name": "primaryCtaLink",
-        "label": "Primary CTA Link",
+        "name": "SecondaryCtaLink",
+        "label": "Secondary CTA Link",
         "valueType": "string"
       }
     ]
