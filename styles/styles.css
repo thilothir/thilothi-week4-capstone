@@ -360,21 +360,21 @@ main .section.region-intro p {
 
 /* Orange Background */
 main .section.orange-bg {
-  background-color: #ea9943;
+  background-color: #a98865;
   margin: 0;
   padding: 80px 0;
 }
 
 /* Gray Background */
 main .section.gray-bg {
-  background-color: #f5f53a;
+  background-color: #e4e4e0;
   margin: 0;
   padding: 80px 0;
 }
 
 /* Region Intro (Best for Explore By Region) */
 main .section.region-intro {
-  background-color: #e2a93f;
+  background-color: #f3c164;
   margin: 0;
   padding: 80px 0;
 }
