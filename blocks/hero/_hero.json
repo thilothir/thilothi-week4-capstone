@@ -76,13 +76,13 @@
         },
         {
           "component": "text",
-          "name": "SecondaryCtaLabel",
+          "name": "secondaryCtaLabel",
           "label": "Secondary CTA Text",
           "valueType": "string"
         },
         {
           "component": "text",
-          "name": "SecondaryCtaLink",
+          "name": "secondaryCtaLink",
           "label": "Secondary CTA Link",
           "valueType": "string"
         }
