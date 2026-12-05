@@ -1,96 +1,118 @@
-/* ==========================
-   FOOTER
-========================== */
-
 footer {
-  background: #0f172a;
+  background: #04153a;
   color: #fff;
-  font-size: 0.95rem;
 }
 
-footer .footer > div {
+footer .footer {
   max-width: 1200px;
   margin: 0 auto;
   padding: 64px 24px 32px;
 }
 
-/* Footer Content Layout */
-
-footer .default-content-wrapper {
+/* Columns Layout */
+footer .columns > div {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 32px;
+  gap: 48px;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  footer .columns > div {
+    grid-template-columns: 1fr 1fr;
+    gap: 120px;
+    align-items: start;
+  }
+}
+
+/* Column Content */
+footer .columns > div > div {
+  display: flex;
+  flex-direction: column;
 }
 
 /* Headings */
-
-footer h3,
 footer h4 {
-  margin-bottom: 16px;
-  color: #fbbf24;
+  color: #fdb913 !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 16px;
+  line-height: 1.2;
 }
 
-footer h3 {
-  font-size: 1.8rem;
-  color: #fff;
+/* Travilo Logo */
+footer h4:first-of-type {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
-footer h4 {
-  font-size: 1.1rem;
-}
-
-/* Paragraphs */
-
+/* Tagline */
 footer p {
-  margin: 0 0 10px;
-  color: rgba(255,255,255,.8);
+  margin: 0 0 16px;
+  color: #e8e8e8;
   line-height: 1.7;
 }
 
-/* Links */
+footer p:first-of-type {
+  color: #d9d9d9;
+  font-size: 1.125rem;
+}
 
+/* Description */
+footer p:nth-of-type(2) {
+  color: #bfc7d5;
+  max-width: 420px;
+}
+
+/* Lists */
+footer ul {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+
+footer ul li {
+  margin-bottom: 14px;
+  color: #fff;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+footer ul li:hover {
+  color: #fdb913;
+  cursor: pointer;
+}
+
+/* Section spacing */
+footer h4:not(:first-child) {
+  margin-top: 24px;
+}
+
+/* Bottom Text */
+footer p:last-child {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* Copyright */
+footer .columns > div > div:last-child p:last-child {
+  margin-top: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(253, 185, 19, 0.25);
+}
+
+/* Privacy */
+footer .columns > div > div:first-child p:last-child {
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* Hover Effect */
 footer a {
-  color: rgba(255,255,255,.8);
+  color: inherit;
   text-decoration: none;
-  transition: color .3s ease;
 }
 
 footer a:hover {
-  color: #fbbf24;
-}
-
-/* Bottom Copyright */
-
-footer .default-content-wrapper > div:last-child {
-  border-top: 1px solid rgba(255,255,255,.15);
-  padding-top: 20px;
-}
-
-/* ==========================
-   TABLET
-========================== */
-
-@media (min-width: 768px) {
-
-  footer .default-content-wrapper {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
-  }
-}
-
-/* ==========================
-   DESKTOP
-========================== */
-
-@media (min-width: 1024px) {
-
-  footer .default-content-wrapper {
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 48px;
-    align-items: start;
-  }
-
-  footer .default-content-wrapper > div:last-child {
-    grid-column: 1 / -1;
-  }
+  color: #fdb913;
 }

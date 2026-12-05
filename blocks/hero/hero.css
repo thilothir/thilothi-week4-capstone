@@ -168,7 +168,7 @@
 
 @media (max-width: 599px) {
   .hero {
-    min-height: 85vh;
+    min-height: 35vh;
     align-items: flex-end;
   }
 
@@ -203,16 +203,17 @@
   }
 
   .hero-buttons {
-    width: 100%;
-    flex-direction: column;
-    gap: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
   }
 
   .hero-button-primary p,
   .hero-button-secondary p {
-    width: 100%;
-    min-width: unset;
-    justify-content: center;
+    min-width: 130px;
+    padding: 12px 20px;
+    font-size: 0.9rem;
   }
 }
 
