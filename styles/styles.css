@@ -330,8 +330,8 @@ main .section.highlight {
 /* Explore By Region Section */
 
 main .section.region-intro {
-  background: #aadbf1;;
-  padding: 80px 0;
+  background-color: #f3c164;
+  padding: 40px 0;
   margin: 0;
 }
 
@@ -343,19 +343,34 @@ main .section.region-intro h1,
 main .section.region-intro h2 {
   text-align: center;
   text-transform: uppercase;
-  font-size: clamp(3rem, 8vw, 5.5rem);
-  font-weight: 900;
-  line-height: 1;
-  margin-bottom: 32px;
-  color: #000;
+  font-size: clamp(2rem, 7vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  color: #131313;
 }
 
 main .section.region-intro p {
   max-width: 900px;
   margin: 0 auto;
-  font-size: 1.5rem;
+  font-size: 1rem;
   line-height: 1.8;
-  color: #000;
+  color: #505050;
+}
+
+@media (width >= 900px) {
+  main .section.region-intro {
+    padding: 80px 0;
+  }
+
+  main .section.region-intro h1,
+  main .section.region-intro h2 {
+    margin-bottom: 32px;
+  }
+
+  main .section.region-intro p {
+    font-size: 1.25rem;
+  }
 }
 
 /* Orange Background */
@@ -372,32 +387,6 @@ main .section.gray-bg {
   padding: 80px 0;
 }
 
-/* Region Intro (Best for Explore By Region) */
-main .section.region-intro {
-  background-color: #f3c164;
-  margin: 0;
-  padding: 80px 0;
-}
-
-main .section.region-intro h1,
-main .section.region-intro h2 {
-  text-align: center;
-  font-size: clamp(3rem, 7vw, 5.5rem);
-  text-transform: uppercase;
-  font-weight: 700;
-  line-height: 1.1;
-  margin-bottom: 32px;
-  color: #131313;
-}
-
-main .section.region-intro p {
-  max-width: 900px;
-  margin: 0 auto;
-  font-size: 1.25rem;
-  line-height: 1.8;
-  color: #505050;
-}
-
 /* ===============================
    TRAVILO REGION BUTTON
 ================================= */
@@ -407,21 +396,16 @@ button.button.regionbtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   padding: 14px 32px;
   min-width: 140px;
-
   border: none;
   border-radius: 999px;
-
   background: #ff7a00;
   color: #fff;
-
   font-size: 16px;
   font-weight: 700;
   text-decoration: none;
-
-  box-shadow: 0 10px 24px rgba(255, 122, 0, 0.35);
+  box-shadow: 0 10px 24px rgb(255 122 0 / 35%);
   transition: all 0.3s ease;
 }
 

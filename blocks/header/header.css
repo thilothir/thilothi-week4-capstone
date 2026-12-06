@@ -28,6 +28,9 @@ header nav[aria-expanded='true'] {
     'tools tools' var(--nav-height) / auto 1fr;
   overflow-y: auto;
   min-height: 100dvh;
+  background: #fff;
+  position: relative;
+  z-index: 9999;
 }
 
 @media (width >= 900px) {
@@ -46,6 +49,8 @@ header nav[aria-expanded='true'] {
   header nav[aria-expanded='true'] {
     min-height: 0;
     overflow: visible;
+    background: transparent;
+    z-index: auto;
   }
 }
 
@@ -169,12 +174,19 @@ header nav[aria-expanded='true'] .nav-sections {
 
 header nav .nav-sections ul {
   list-style: none;
-  padding-left: 0;
+  padding: 24px 0;
   font-size: var(--body-font-size-s);
+}
+
+header nav .nav-sections a {
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
 }
 
 header nav .nav-sections ul > li {
   font-weight: 500;
+  margin-bottom: 16px;
 }
 
 header nav .nav-sections ul > li > ul {
@@ -226,6 +238,17 @@ header nav .nav-sections ul > li > ul > li {
     display: flex;
     gap: 24px;
     margin: 0;
+    padding: 0;
+  }
+
+  header nav .nav-sections a {
+    font-size: inherit;
+    font-weight: inherit;
+    text-decoration: inherit;
+  }
+
+  header nav .nav-sections ul > li {
+    margin-bottom: 0;
   }
 
   header nav .nav-sections .default-content-wrapper > ul > li {
@@ -278,35 +301,4 @@ header nav .nav-tools {
 header {
   position: relative;
   z-index: 10000;
-}
-
-/* Lock page scroll when menu is open */
-/* Mobile navigation styling only */
-
-@media (max-width: 899px) {
-
-  header nav[aria-expanded='true'] {
-    background: #fff;
-    position: relative;
-    z-index: 9999;
-  }
-
-  header nav[aria-expanded='true'] .nav-sections {
-    display: block;
-    visibility: visible;
-  }
-
-  header nav .nav-sections ul {
-    padding: 24px 0;
-  }
-
-  header nav .nav-sections li {
-    margin-bottom: 16px;
-  }
-
-  header nav .nav-sections a {
-    font-size: 18px;
-    font-weight: 500;
-    text-decoration: none;
-  }
 }

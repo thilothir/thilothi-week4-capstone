@@ -6,22 +6,32 @@ footer {
 footer .footer {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 64px 24px 32px;
+  padding: 40px 20px 24px;
 }
 
 /* Columns Layout */
 footer .columns > div {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 48px;
+  gap: 32px;
 }
 
-/* Desktop */
-@media (min-width: 768px) {
+/* Tablet and up */
+@media (width >= 768px) {
+  footer .footer {
+    padding: 64px 24px 32px;
+  }
+
   footer .columns > div {
     grid-template-columns: 1fr 1fr;
-    gap: 120px;
+    gap: 48px;
     align-items: start;
+  }
+}
+
+@media (width >= 1200px) {
+  footer .columns > div {
+    gap: 120px;
   }
 }
 
@@ -91,20 +101,20 @@ footer h4:not(:first-child) {
 
 /* Bottom Text */
 footer p:last-child {
-  color: rgba(255, 255, 255, 0.65);
+  color: rgb(255 255 255 / 65%);
 }
 
 /* Copyright */
 footer .columns > div > div:last-child p:last-child {
   margin-top: 16px;
   padding-top: 24px;
-  border-top: 1px solid rgba(253, 185, 19, 0.25);
+  border-top: 1px solid rgb(253 185 19 / 25%);
 }
 
 /* Privacy */
 footer .columns > div > div:first-child p:last-child {
   margin-top: 12px;
-  color: rgba(255, 255, 255, 0.65);
+  color: rgb(255 255 255 / 65%);
 }
 
 /* Hover Effect */
