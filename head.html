@@ -4,6 +4,28 @@
   move-to-http-header="true"
 >
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<script nonce="aem">
+  (() => {
+    const observer = new MutationObserver(() => {
+      const image = document.querySelector('main picture img');
+      if (!image) return;
+      const imageURL = new URL(image.src, document.baseURI);
+      imageURL.searchParams.set('width', window.matchMedia('(min-width: 600px)').matches ? '1500' : '750');
+      imageURL.searchParams.set('format', 'avif');
+      imageURL.searchParams.set('optimize', 'medium');
+      const preload = document.createElement('link');
+      preload.rel = 'preload';
+      preload.as = 'image';
+      preload.type = 'image/avif';
+      preload.href = imageURL.href;
+      preload.fetchPriority = 'high';
+      document.head.append(preload);
+      observer.disconnect();
+    });
+    observer.observe(document, { childList: true, subtree: true });
+    document.addEventListener('DOMContentLoaded', () => observer.disconnect(), { once: true });
+  })();
+</script>
 <script nonce="aem" src="/scripts/aem.js" type="module"></script>
 <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
 <link rel="stylesheet" href="/styles/styles.css"/>

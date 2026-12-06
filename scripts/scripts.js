@@ -46,6 +46,31 @@ export function moveInstrumentation(from, to) {
 }
 
 /**
+ * Adds responsive AVIF sources before the existing image sources.
+ * @param {Element} picture The picture element to update
+ * @param {Array<{media?: string, width: string}>} breakpoints Image widths and media queries
+ */
+export function addAVIFSources(picture, breakpoints) {
+  const image = picture.querySelector('img');
+  if (!image) return;
+
+  const imageURL = new URL(image.src, window.location.href);
+  const sources = breakpoints.map(({ media, width }) => {
+    const source = document.createElement('source');
+    const url = new URL(imageURL);
+    url.searchParams.set('width', width);
+    url.searchParams.set('format', 'avif');
+    url.searchParams.set('optimize', 'medium');
+    source.type = 'image/avif';
+    source.srcset = url.href;
+    if (media) source.media = media;
+    return source;
+  });
+
+  picture.prepend(...sources);
+}
+
+/**
  * load fonts.css and set a session storage flag
  */
 async function loadFonts() {

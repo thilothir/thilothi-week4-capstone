@@ -1,5 +1,16 @@
+import { addAVIFSources } from '../../scripts/scripts.js';
+
 export default function decorate(block) {
   const rows = [...block.children];
+  const picture = rows[0]?.querySelector('picture');
+  if (picture) {
+    const image = picture.querySelector('img');
+    if (image) image.fetchPriority = 'high';
+    addAVIFSources(picture, [
+      { media: '(min-width: 600px)', width: '1500' },
+      { width: '750' },
+    ]);
+  }
 
   const content = rows[2];
   if (!content) return;

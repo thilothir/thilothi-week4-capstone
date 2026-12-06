@@ -1,5 +1,5 @@
 import { createOptimizedPicture } from '../../scripts/aem.js';
-import { moveInstrumentation } from '../../scripts/scripts.js';
+import { addAVIFSources, moveInstrumentation } from '../../scripts/scripts.js';
 
 export default function decorate(block) {
   /* change to ul, li */
@@ -17,6 +17,11 @@ export default function decorate(block) {
   ul.querySelectorAll('picture > img').forEach((img) => {
     const optimizedPic = createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }]);
     moveInstrumentation(img, optimizedPic.querySelector('img'));
+    addAVIFSources(optimizedPic, [
+      { media: '(min-width: 900px)', width: '750' },
+      { media: '(min-width: 600px)', width: '600' },
+      { width: '500' },
+    ]);
     img.closest('picture').replaceWith(optimizedPic);
   });
   block.replaceChildren(ul);
